@@ -1,0 +1,34 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+
+# Node
+node_modules/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Ambiente local
+.env
+.env.*
+!.env.example
+
+
+
+
+
+
+
+
+
+
+
+
+
+
